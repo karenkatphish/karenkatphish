@@ -29,7 +29,7 @@ ${\textsf{\color{#AECFD6} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
 ${\textsf{\color{#AECFD6}        ／＞　 フ }}$<br>
 ${\textsf{\color{#AECFD6}       | 　-　-| }}$<br>
 ${\textsf{\color{#AECFD6}      ／ ミ x ノ }}$<br>
-${\textsf{\color{#AECFD6}     /　　　　 | }}$<br
+${\textsf{\color{#AECFD6}     /　　　　 | }}$<br>
 ${\textsf{\color{#AECFD6}    /　 ヽ　　 ﾉ            へ     ╱|、 ♡     ╱|、}}$<br>
 ${\textsf{\color{#AECFD6}    │　　|　|　|     ૮  -   ՛ )  (˚ˎ 。7    (`   - 7 }}$<br>
 ${\textsf{\color{#AECFD6}／￣|　　 |　|　|     /   -  ៸|   |、˜〵     |、-〵 }}$<br>
