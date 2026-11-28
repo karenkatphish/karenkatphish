@@ -34,7 +34,7 @@ ${\textsf{\color{#AECFD6}      /　　　　 | }}$<br>
 ${\textsf{\color{#AECFD6}     /　 ヽ　　 ﾉ            へ     ╱|、 ♡    ╱|、}}$<br>
 ${\textsf{\color{#AECFD6}     │　　|　|　|     ૮  -   ՛ )  (˚ˎ 。7    (`   - 7 }}$<br>
 ${\textsf{\color{#AECFD6} ／￣|　　 |　|　|     /   -  ៸|   |、˜〵     |、-〵 }}$<br>
-${\textsf{\color{#AECFD6} (￣ヽ＿_ヽ_)__)   乀 (ˍ, ل ل  じしˍ,)ノ じしˍ,)ノ }}$<br>
+${\textsf{\color{#AECFD6} (￣ヽ__ヽ_)__)   乀 (ˍ, ل ل  じしˍ,)ノ じしˍ,)ノ }}$<br>
 ${\textsf{\color{#AECFD6}＼二) }}$
 
 </details>
