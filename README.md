@@ -26,12 +26,12 @@ ${\textsf{\color{#AECFD6} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
 
 <summary>≧⩊≦</summary>
 
-${\textsf{\color{#AECFD6}         ／＞　 フ }}$
-${\textsf{\color{#AECFD6}        | 　_　_| }}$
-${\textsf{\color{#AECFD6}      ／` ミ＿xノ }}$
-${\textsf{\color{#AECFD6}      /　　　　 | }}$
-${\textsf{\color{#AECFD6}     /　 ヽ　　 ﾉ           へ     ╱|、 ♡     ╱|、}}$
-${\textsf{\color{#AECFD6}    │　　|　|　|    ૮  -   ՛ )  (˚ˎ 。7    (`   - 7 }}$
+${\textsf{\color{#AECFD6}        ／＞　 フ }}$
+${\textsf{\color{#AECFD6}       | 　_　_| }}$
+${\textsf{\color{#AECFD6}      ／ ミ x ノ }}$
+${\textsf{\color{#AECFD6}     /　　　　 | }}$
+${\textsf{\color{#AECFD6}    /　 ヽ　　 ﾉ            へ     ╱|、 ♡     ╱|、}}$
+${\textsf{\color{#AECFD6}    │　　|　|　|     ૮  -   ՛ )  (˚ˎ 。7    (`   - 7 }}$
 ${\textsf{\color{#AECFD6}／￣|　　 |　|　|     /   ⁻  ៸|   |、˜〵     |、⁻〵 }}$
 ${\textsf{\color{#AECFD6}(￣ヽ＿_ヽ_)__)   乀 (ˍ, ل ل  じしˍ,)ノ じしˍ,)ノ }}$
 ${\textsf{\color{#AECFD6}＼二) }}$
