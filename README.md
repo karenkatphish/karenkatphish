@@ -26,7 +26,7 @@ ${\textsf{\color{#AECFD6} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
 
 <summary>≧⩊≦</summary>
 
-
+<div>‎‎ ‎‎‎ ‎‎‎ </div>
 ${\textsf{\color{#AECFD6}         ／＞　 フ }}$<br>
 ${\textsf{\color{#AECFD6}        | 　-　-| }}$<br>
 ${\textsf{\color{#AECFD6}       ／ ミ x ノ }}$<br>
