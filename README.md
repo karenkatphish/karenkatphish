@@ -26,13 +26,13 @@ ${\textsf{\color{#AECFD6} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
 
 <summary>≧⩊≦</summary>
 
-${\textsf{\color{#AECFD6}        ／＞　 フ }}$
-${\textsf{\color{#AECFD6}       | 　-　-| }}$
-${\textsf{\color{#AECFD6}      ／ ミ x ノ }}$
-${\textsf{\color{#AECFD6}     /　　　　 | }}$
-${\textsf{\color{#AECFD6}    /　 ヽ　　 ﾉ            へ     ╱|、 ♡     ╱|、}}$
-${\textsf{\color{#AECFD6}    │　　|　|　|     ૮  -   ՛ )  (˚ˎ 。7    (`   - 7 }}$
-${\textsf{\color{#AECFD6}／￣|　　 |　|　|     /   -  ៸|   |、˜〵     |、-〵 }}$
-${\textsf{\color{#AECFD6}(￣ヽ＿_ヽ_)__)   乀 (ˍ, ل ل  じしˍ,)ノ じしˍ,)ノ }}$
+${\textsf{\color{#AECFD6}        ／＞　 フ }}$<br>
+${\textsf{\color{#AECFD6}       | 　-　-| }}$<br>
+${\textsf{\color{#AECFD6}      ／ ミ x ノ }}$<br>
+${\textsf{\color{#AECFD6}     /　　　　 | }}$<br
+${\textsf{\color{#AECFD6}    /　 ヽ　　 ﾉ            へ     ╱|、 ♡     ╱|、}}$<br>
+${\textsf{\color{#AECFD6}    │　　|　|　|     ૮  -   ՛ )  (˚ˎ 。7    (`   - 7 }}$<br>
+${\textsf{\color{#AECFD6}／￣|　　 |　|　|     /   -  ៸|   |、˜〵     |、-〵 }}$<br>
+${\textsf{\color{#AECFD6}(￣ヽ＿_ヽ_)__)   乀 (ˍ, ل ل  じしˍ,)ノ じしˍ,)ノ }}$<br>
 ${\textsf{\color{#AECFD6}＼二) }}$
 </details>
