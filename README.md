@@ -20,3 +20,19 @@ ${\textsf{\color{#AECFD6} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=zfg62trznmgg4vj9izv3223wg&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=eb7f31&bar_color_cover=false">
   </a>
+
+  <div align="center">
+<details>
+
+<summary>≧⩊≦</summary>
+
+${\textsf{\color{#AECFD6}         ／＞　 フ }}$
+${\textsf{\color{#AECFD6}        | 　_　_| }}$
+${\textsf{\color{#AECFD6}      ／` ミ＿xノ }}$
+${\textsf{\color{#AECFD6}      /　　　　 | }}$
+${\textsf{\color{#AECFD6}     /　 ヽ　　 ﾉ           へ     ╱|、 ♡     ╱|、}}$
+${\textsf{\color{#AECFD6}    │　　|　|　|    ૮  -   ՛ )  (˚ˎ 。7    (`   - 7 }}$
+${\textsf{\color{#AECFD6}／￣|　　 |　|　|     /   ⁻  ៸|   |、˜〵     |、⁻〵 }}$
+${\textsf{\color{#AECFD6}(￣ヽ＿_ヽ_)__)   乀 (ˍ, ل ل  じしˍ,)ノ じしˍ,)ノ }}$
+${\textsf{\color{#AECFD6}＼二) }}$
+</details>
