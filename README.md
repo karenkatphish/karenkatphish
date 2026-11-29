@@ -29,7 +29,7 @@ ${\textsf{\color{#AECFD6} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
     
 <details>
 
-<summary>${\textsf{\color{#AECFD6}₍ˆ. .ˆ₎ ‎‎ ‎‎‎ ‎‎‎ ⟆}}$</summary>
+<summary>${\textsf{\color{#AECFD6}₍ˆ ‎‎ ‎‎‎ ‎‎‎ . ‎‎ ‎‎‎ ‎‎‎ . ‎‎ ‎‎‎ ‎‎‎ ˆ₎ ‎‎ ‎‎‎ ‎‎‎ ⟆}}$</summary>
 
 <div>‎‎ ‎‎‎ ‎‎‎ </div>
 
