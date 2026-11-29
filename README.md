@@ -33,7 +33,7 @@ ${\textsf{\color{#AECFD6} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
 
 <div>‎‎ ‎‎‎ ‎‎‎ </div>
 
-${\textsf{\color{#AECFD6}me and my babies ♡}}$
+${\textsf{\color{#AECFD6}me and my babies ‎‎ ‎‎‎ ‎‎‎ ‎‎‎‎‎♡}}$
 
 ```
 ‎‎‎ ‎‎‎ ‎‎‎ ／＞　 フ
