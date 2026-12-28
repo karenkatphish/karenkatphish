@@ -14,7 +14,7 @@
 
 <p align="left"> 
 ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎ ‎‎‎karen ‎‎ ‎‎‎ ‎‎‎ ‎‎‎‎‎ₒᵤ ‎‎ ‎‎‎ ‎‎‎ katana}}$ ‎‎ ‎‎‎ ‎ ‎‎<img width="3%" height="2%" src="https://i.ibb.co/v6z8xVD5/Karen-Emblem-v2.webp" /> ‎‎ ‎‎‎ ‎ ‎‎‎‎ ${\textsf{\color{#E6D4CA}20 ‎‎ ‎‎‎ ‎‎‎ yo}}$<br>
-${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎‎‎‎ any ‎‎ ‎‎‎ ‎‎‎ prns ‎‎ ‎‎‎ ‎‎‎ no ‎‎ ‎‎‎ ‎‎‎ they ‎‎ ‎‎‎ ‎‎‎ ︶‎‎‎ ‎‎ ‎‎‎ ‎‎‎ g}}$<br>
+${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎‎‎‎ any ‎‎ ‎‎‎ ‎‎‎ prns ‎‎ ‎‎‎ ‎‎‎ no ‎‎ ‎‎‎ ‎‎‎ }}$<br> [they](https://pronouns.cc/@decayingcrow) ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎‎‎ ︶‎‎‎ ‎‎ ‎‎‎ ‎‎‎ g}}$
 ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎‎‎‎‎‎ ‎‎ ‎‎‎ ‎‎‎‎‎‎ ‎‎‎‎eng ‎‎ ‎‎‎ ‎‎‎ ╱ ‎‎ ‎‎‎ ‎‎‎ esp ‎‎ ‎‎‎ ‎‎‎ 𓈒 ‎‎ ‎‎‎ ‎‎‎ c+h ‎‎ ‎‎‎ ‎‎‎ is ‎‎ ‎‎‎ ‎‎‎ enc ‎‎ ‎‎‎ ‎‎‎ ₍ ˆ ‎‎. ‎‎. ˆ ₎ ‎‎ ⟆}}$<br>
 
 
