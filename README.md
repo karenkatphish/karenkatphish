@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=karenkatphish&color=E6D4CA&label=‎‎‎≧⩊≦‎‎‎ ‎‎‎&abbreviated=true)
+![](https://komarev.com/ghpvc/?username=karenkatphish&color=E6D4CA&label=‎‎‎≧⩊≦‎‎‎&abbreviated=true)
 
 <img align="left" src="https://i.ibb.co/6RdB1hJQ/Untitled16-20261227224351.png" width="350">
 </div>
