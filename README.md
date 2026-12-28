@@ -4,7 +4,7 @@
 
 ![](https://komarev.com/ghpvc/?username=karenkatphish&color=E6D4CA&label=‎‎‎≧⩊≦‎‎‎&abbreviated=true)
 
-‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎‎‎‎‎[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Georgia&size=15&pause=1000&color=E6D4CA&width=435&lines=+%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80"+love's+the+only+thing+worth+being+alive+for+.+.+.+")](https://git.io/typing-svg)[♡](https://open.spotify.com/track/0GIpH1U5aSzgeMfxFaG7cp?si=42232a628a1341a7)
+‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎‎‎‎‎[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Georgia&size=15&pause=1000&color=E6D4CA&width=435&lines=+%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80"+love's+the+only+thing+worth+being+alive+for+")](https://git.io/typing-svg)[♡](https://open.spotify.com/track/0GIpH1U5aSzgeMfxFaG7cp?si=42232a628a1341a7)
 
 <img align="left" src="https://i.ibb.co/6RdB1hJQ/Untitled16-20261227224351.png" width="350">
 </div>
