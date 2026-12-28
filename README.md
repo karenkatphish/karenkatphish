@@ -23,7 +23,7 @@ ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
    
   <div>‎‎ ‎‎‎ ‎‎‎ </div>
 
-<img align="right" src="https://i.ibb.co/84sKh3yz/Untitled16-20261227235326.png" width="350">
+<img align="center" src="https://i.ibb.co/84sKh3yz/Untitled16-20261227235326.png" width="350">
 </div>
 
 <p align="left"> 
