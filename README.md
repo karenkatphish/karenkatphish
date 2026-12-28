@@ -15,14 +15,11 @@
 <p align="left"> 
 ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ ‎‎‎karen ‎‎ ‎‎‎ ‎‎‎ ‎‎‎‎‎ₒᵤ ‎‎ ‎‎‎ ‎‎‎ katana}}$ ‎‎ ‎‎‎ ‎ ‎‎<img width="3%" height="2%" src="https://i.ibb.co/v6z8xVD5/Karen-Emblem-v2.webp" /> ‎‎ ‎‎‎ ‎ ‎‎‎‎ ${\textsf{\color{#E6D4CA}twenty}}$<br>
 ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎‎‎‎  ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎  ‎‎‎‎‎‎‎‎any ‎‎ ‎‎‎ ‎‎‎ prns ‎‎ ‎‎‎ ‎‎‎  𓈒‎‎‎ ‎‎ ‎‎‎ ‎‎‎ no ‎‎ ‎‎‎ ‎‎‎ they ‎‎ ‎‎‎ ‎‎‎ ︶‎‎‎ ‎‎ ‎‎‎ ‎‎‎ eng ‎‎ ‎‎‎ ‎‎‎ ╱ ‎‎ ‎‎‎ ‎‎‎ esp}}$
-
    <div>‎‎ ‎‎‎ ‎‎‎ </div>
     
 <p align="center"> 
-   <img src="https://i.ibb.co/sJHNzp7c/Untitled15-20261227234303.png" width="300">
-   
+   <img src="https://i.ibb.co/sJHNzp7c/Untitled15-20261227234303.png" width="300">   
   <div>‎‎ ‎‎‎ ‎‎‎ </div>
-
  ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ [fluffle](https://fluffle.cc/karenkatphish) ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎ ‎‎   ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎ ‎‎ ‎[ata](https://decayingcrow.atabook.org/) 
 
 <img align="right" src="https://i.ibb.co/84sKh3yz/Untitled16-20261227235326.png" width="350">
