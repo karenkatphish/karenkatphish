@@ -4,7 +4,7 @@
 
 ![](https://komarev.com/ghpvc/?username=karenkatphish&color=E6D4CA&label=‎‎‎≧⩊≦‎‎‎&abbreviated=true)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Georgia&size=15&pause=1000&color=E6D4CA&width=435&lines=+%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80"+You+screwed+with+the+wrong+family+.+.+.+")](https://git.io/typing-svg)
+‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Georgia&size=15&pause=1000&color=E6D4CA&width=435&lines=+%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80"+You+screwed+with+the+wrong+family+.+.+.+")](https://git.io/typing-svg)
 
 <img align="left" src="https://i.ibb.co/6RdB1hJQ/Untitled16-20261227224351.png" width="350">
 </div>
