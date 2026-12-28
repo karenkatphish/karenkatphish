@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=karenkatphish&color=E6D4CA&label=୨୧&abbreviated=true)
+![](https://komarev.com/ghpvc/?username=karenkatphish&color=E6D4CA&label=≧⩊≦&abbreviated=true)
 
 <img align="left" src="https://i.ibb.co/6RdB1hJQ/Untitled16-20261227224351.png" width="350">
 </div>
@@ -26,9 +26,5 @@ ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
   <div>‎‎ ‎‎‎ ‎‎‎ </div>
   
  <div>‎‎ ‎‎‎ ‎‎‎ </div>
-
-<div align="center">
-
-${\textsf{\color{#E6D4CA}≧⩊≦}}$
 
 <img src="https://i.ibb.co/jP0JzF2Q/Untitled15-20261227222550.png">
