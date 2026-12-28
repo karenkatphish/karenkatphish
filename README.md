@@ -16,7 +16,7 @@
 ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ ‎‎‎karen ‎‎ ‎‎‎ ‎‎‎ , ‎‎ ‎‎‎ ‎‎‎ ‎‎‎‎‎‎‎‎‎‎katana ‎‎ ‎‎‎ ‎‎‎ ‎‎‎‎‎ₒᵤ ‎‎ ‎‎‎ ‎‎‎ kat}}$ ‎‎ ‎‎‎ ‎ ‎‎<img width="3%" height="2%" src="https://i.ibb.co/v6z8xVD5/Karen-Emblem-v2.webp" /> ‎‎ ‎‎‎ ‎ ‎‎‎‎ ${\textsf{\color{#E6D4CA}twenty}}$<br>
 ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎‎‎‎  ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎  ‎‎‎‎‎‎‎‎any ‎‎ ‎‎‎ ‎‎‎ prns ‎‎ ‎‎‎ ‎‎‎  𓈒‎‎‎ ‎‎ ‎‎‎ ‎‎‎ no ‎‎ ‎‎‎ ‎‎‎ they ‎‎ ‎‎‎ ‎‎‎ ︶‎‎‎ ‎‎ ‎‎‎ ‎‎‎ eng ‎‎ ‎‎‎ ‎‎‎ ╱ ‎‎ ‎‎‎ ‎‎‎ esp}}$
 
-   <img src="https://i.ibb.co/sJHNzp7c/Untitled15-20261227234303.png" width="300">
+   <img align="center" src="https://i.ibb.co/sJHNzp7c/Untitled15-20261227234303.png" width="300">
    
   <div>‎‎ ‎‎‎ ‎‎‎ </div>
 
