@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=karenkatphish&color=AECFD6&label=Kittens&abbreviated=true)
+![](https://komarev.com/ghpvc/?username=karenkatphish&color=E6D4CA&label=୨୧&abbreviated=true)
 
 <img align="left" src="https://i.ibb.co/ght0yxp/Untitled11-20261126225613.png" width="350">
 </div>
@@ -11,9 +11,9 @@
   </div>
 
 <p align="left"> 
-${\textsf{\color{#AECFD6} ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎ ‎‎‎katana ‎‎ ‎‎‎ ‎‎‎ ‎‎‎‎‎ₒᵤ ‎‎ ‎‎‎ ‎‎‎ dave}}$ ‎‎ ‎‎‎ ‎ ‎‎<img width="3%" height="2%" src="https://i.ibb.co/v6z8xVD5/Karen-Emblem-v2.webp" /> ‎‎ ‎‎‎ ‎ ‎‎‎‎ ${\textsf{\color{#AECFD6}any ‎‎ ‎‎‎ ‎‎‎ prns ‎‎ ‎‎‎ ‎‎‎ no ‎‎ ‎‎‎ ‎‎‎ they}}$<br>
-${\textsf{\color{#AECFD6} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎‎‎‎ ‎‎‎‎‎‎‎20 ‎‎ ‎‎‎ ‎‎‎ ︶‎‎‎ ‎‎ ‎‎‎ ‎‎‎ unlabeled ‎‎ ‎‎‎ ‎‎‎ employed ‎‎ ‎‎‎ ‎‎‎ enby‎‎‎ ‎‎ ‎‎‎ ‎‎‎ cat}}$<br>
-${\textsf{\color{#AECFD6} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎‎‎‎‎‎ ‎‎ ‎‎‎ ‎‎‎‎‎‎ ‎‎‎‎eng ‎‎ ‎‎‎ ‎‎‎ ╱ ‎‎ ‎‎‎ ‎‎‎ esp ‎‎ ‎‎‎ ‎‎‎ 𓈒 ‎‎ ‎‎‎ ‎‎‎ c+h ‎‎ ‎‎‎ ‎‎‎ is ‎‎ ‎‎‎ ‎‎‎ enc ‎‎ ‎‎‎ ‎‎‎ ₍ ˆ ‎‎. ‎‎. ˆ ₎ ‎‎ ⟆}}$<br>
+${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎ ‎‎‎katana ‎‎ ‎‎‎ ‎‎‎ ‎‎‎‎‎ₒᵤ ‎‎ ‎‎‎ ‎‎‎ dave}}$ ‎‎ ‎‎‎ ‎ ‎‎<img width="3%" height="2%" src="https://i.ibb.co/v6z8xVD5/Karen-Emblem-v2.webp" /> ‎‎ ‎‎‎ ‎ ‎‎‎‎ ${\textsf{\color{#E6D4CA}any ‎‎ ‎‎‎ ‎‎‎ prns ‎‎ ‎‎‎ ‎‎‎ no ‎‎ ‎‎‎ ‎‎‎ they}}$<br>
+${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎‎‎‎ ‎‎‎‎‎‎‎20 ‎‎ ‎‎‎ ‎‎‎ ︶‎‎‎ ‎‎ ‎‎‎ ‎‎‎ unlabeled ‎‎ ‎‎‎ ‎‎‎ employed ‎‎ ‎‎‎ ‎‎‎ enby‎‎‎ ‎‎ ‎‎‎ ‎‎‎ cat}}$<br>
+${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎‎‎‎‎‎ ‎‎ ‎‎‎ ‎‎‎‎‎‎ ‎‎‎‎eng ‎‎ ‎‎‎ ‎‎‎ ╱ ‎‎ ‎‎‎ ‎‎‎ esp ‎‎ ‎‎‎ ‎‎‎ 𓈒 ‎‎ ‎‎‎ ‎‎‎ c+h ‎‎ ‎‎‎ ‎‎‎ is ‎‎ ‎‎‎ ‎‎‎ enc ‎‎ ‎‎‎ ‎‎‎ ₍ ˆ ‎‎. ‎‎. ˆ ₎ ‎‎ ⟆}}$<br>
 
 
  ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎ ‎‎ ‎‎ ‎‎‎  ‎‎ ‎‎‎  ‎‎ ‎‎‎  ‎ ‎‎‎‎‎‎ ‎‎‎  ‎‎ ‎‎‎  ‎‎‎‎‎  ‎ ‎‎‎‎‎‎ ‎‎‎  ‎‎ ‎‎‎  ‎‎‎‎‎  ‎ ‎‎‎‎‎‎ ‎‎‎  ‎‎ ‎‎‎[fluffle](https://fluffle.cc/karenkatphish) ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎‎ ‎[ata](https://decayingcrow.atabook.org/) 
