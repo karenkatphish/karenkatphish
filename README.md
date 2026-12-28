@@ -31,7 +31,7 @@ ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
 
 <p align="left"> 
   
-‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎ ‎‎ ‎‎ ‎‎‎  ‎‎ ‎‎‎  ‎‎ ‎‎‎  ‎ ‎‎‎‎‎‎ ‎‎‎  ‎‎ ‎‎‎  ‎‎‎‎‎  ‎ ‎‎‎‎‎‎ ‎‎‎  ‎‎ ‎‎‎  ‎‎‎‎‎  ‎ ‎‎‎‎‎‎ ‎‎‎  ‎‎ ‎‎‎[fluffle](https://fluffle.cc/karenkatphish) ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎‎ ‎[ata](https://decayingcrow.atabook.org/) 
+‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎ ‎‎‎   ‎‎ ‎‎‎ ‎‎‎ ‎‎‎   ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ ‎‎‎[fluffle](https://fluffle.cc/karenkatphish) ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎‎ ‎[ata](https://decayingcrow.atabook.org/) 
   
 <p align="left">  
   <a href="https://github.com/kittinan/spotify-github-profile">
