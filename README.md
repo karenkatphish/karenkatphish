@@ -20,6 +20,7 @@ ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
 <p align="center"> 
    <img src="https://i.ibb.co/sJHNzp7c/Untitled15-20261227234303.png" width="300">   
   <div>‎‎ ‎‎‎ ‎‎‎ </div>
+  
  ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎  ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ [fluffle](https://fluffle.cc/karenkatphish) ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎ ‎‎   ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎ ‎‎ ‎[ata](https://decayingcrow.atabook.org/) 
 
 <img align="right" src="https://i.ibb.co/84sKh3yz/Untitled16-20261227235326.png" width="350">
