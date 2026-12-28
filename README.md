@@ -19,7 +19,7 @@ ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
 <img align="right" src="https://i.ibb.co/6RdB1hJQ/Untitled16-20261227224351.png" width="350">
 </div>
 
-<p align="right"> 
+<p align="left"> 
 <img src="https://i.ibb.co/Lh2ncmwr/531-B9019-2446-4720-95-D1-937-FC30-FF1-D9.png" width="300">
 
 <p align="left"> 
