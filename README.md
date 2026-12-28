@@ -1,3 +1,5 @@
+<img src="https://i.ibb.co/cK9VXLw2/Untitled15-20261227222403.png">
+
 <div align="center">
 
 ![](https://komarev.com/ghpvc/?username=karenkatphish&color=AECFD6&label=Kittens&abbreviated=true)
@@ -46,3 +48,5 @@ ${\textsf{\color{#AECFD6}me and my babies ‎‎ ‎‎‎ ‎‎‎ ‎‎‎�
 ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎(￣ヽ＿‎‎ ‎‎‎ ‎‎‎_ヽ_)__)  ‎‎ ‎‎‎  ‎‎‎ ‎‎‎乀 (ˍ, ل ل  じしˍ,)ノじしˍ,)ノ
 ```
 </details>
+
+<img src="https://i.ibb.co/jP0JzF2Q/Untitled15-20261227222550.png">
