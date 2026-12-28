@@ -31,11 +31,11 @@ ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
     
 <details>
 
-<summary>${\textsf{\color{#AECFD6}≧⩊≦}}$</summary>
+<summary>${\textsf{\color{#E6D4CA}≧⩊≦}}$</summary>
 
 <div>‎‎ ‎‎‎ ‎‎‎ </div>
 
-${\textsf{\color{#AECFD6}me and my babies ‎‎ ‎‎‎ ‎‎‎ ‎‎‎‎‎♡}}$
+${\textsf{\color{#E6D4CA}me and my babies ‎‎ ‎‎‎ ‎‎‎ ‎‎‎‎‎♡}}$
 
 ```
 ‎‎‎ ‎‎‎ ‎‎‎ ／＞　 フ
