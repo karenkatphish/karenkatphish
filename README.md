@@ -38,8 +38,4 @@ ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=zfg62trznmgg4vj9izv3223wg&cover_image=true&theme=novatorem&show_offline=true&background_color=AECFD6&interchange=false&profanity=false&hide_remaster=false&bar_color=AECFD6&bar_color_cover=false">
   </a>
 
-  <div>‎‎ ‎‎‎ ‎‎‎ </div>
-  
- <div>‎‎ ‎‎‎ ‎‎‎ </div>
-
 <img src="https://i.ibb.co/jP0JzF2Q/Untitled15-20261227222550.png">
