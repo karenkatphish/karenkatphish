@@ -23,10 +23,10 @@ ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
    
   <div>‎‎ ‎‎‎ ‎‎‎ </div>
 
-<img align="center" src="https://i.ibb.co/84sKh3yz/Untitled16-20261227235326.png" width="350">
+<img align="left" src="https://i.ibb.co/84sKh3yz/Untitled16-20261227235326.png" width="350">
 </div>
 
-<p align="left"> 
+<p align="center"> 
 <img src="https://i.ibb.co/Lh2ncmwr/531-B9019-2446-4720-95-D1-937-FC30-FF1-D9.png" width="300">
 
 <p align="left"> 
