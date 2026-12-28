@@ -4,7 +4,7 @@
 
 ![](https://komarev.com/ghpvc/?username=karenkatphish&color=E6D4CA&label=୨୧&abbreviated=true)
 
-<img align="left" src="https://i.ibb.co/ght0yxp/Untitled11-20261126225613.png" width="350">
+<img align="left" src="https://i.ibb.co/6RdB1hJQ/Untitled16-20261227224351.png" width="350">
 </div>
 
 ‎‎‎ ‎‎‎ [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Georgia&size=15&pause=1000&color=E6D4CA&width=435&lines=+%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80"+You+screwed+with+the+wrong+family+.+.+.+")](https://git.io/typing-svg)
@@ -28,25 +28,7 @@ ${\textsf{\color{#E6D4CA} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎
  <div>‎‎ ‎‎‎ ‎‎‎ </div>
 
 <div align="center">
-    
-<details>
 
-<summary>${\textsf{\color{#E6D4CA}≧⩊≦}}$</summary>
-
-<div>‎‎ ‎‎‎ ‎‎‎ </div>
-
-${\textsf{\color{#E6D4CA}me and my babies ‎‎ ‎‎‎ ‎‎‎ ‎‎‎‎‎♡}}$
-
-```
-‎‎‎ ‎‎‎ ‎‎‎ ／＞　 フ
-‎‎ ‎‎‎ ‎‎‎ | 　_　_| 
- ／` ミ＿xノ 
-/　　　　 |
-             ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ /　 ヽ　　 ﾉ               へ   ╱|、 ♡ ╱|、
-‎‎‎ ‎‎‎ ‎‎‎ ‎‎‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎  ‎‎‎│　　|　|　|         ૮  -  ՛ )(˚ˎ 。7 (` - 7
-‎‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎  ／￣|　　 |　|　|          /  ⁻  ៸| |、˜〵   |、⁻〵
-‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎‎‎ ‎‎‎ ‎‎‎ ‎‎ ‎‎‎(￣ヽ＿‎‎ ‎‎‎ ‎‎‎_ヽ_)__)  ‎‎ ‎‎‎  ‎‎‎ ‎‎‎乀 (ˍ, ل ل  じしˍ,)ノじしˍ,)ノ
-```
-</details>
+${\textsf{\color{#E6D4CA}≧⩊≦}}$
 
 <img src="https://i.ibb.co/jP0JzF2Q/Untitled15-20261227222550.png">
